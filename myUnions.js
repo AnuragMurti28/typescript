@@ -23,8 +23,12 @@ function getDbId(id) {
     }
 }
 //arrays
-var data = [1, 2, 3, "4"];
-var dataOne = [1, 2, 3, "4"]; // error because dataOne can only have string
-var dataTwo = [1, 2, 3, "4"]; // no error because dataTwo can have number or string
-var dataThree = [1, 2, 3, "4", true]; // error because dataThree can be array of string or array of number not both
+// const data: number[] = [1,2,3,"4"];
+// const dataOne: (string)[] = [1,2,3,"4"]; // error because dataOne can only have string
+// const dataTwo: (string | number)[] = [1,2,3,"4"]; // no error because dataTwo can have number or string
+// const dataThree: string[] | number[] = [1,2,3,"4", true]; // error because dataThree can be array of string or array of number not both
 var dataFour = [1, 2, 3, "4", true]; // no error because dataFour can have number or string or boolean    
+var seatAllotment;
+seatAllotment = "aisle"; // no error
+seatAllotment = "middle"; // no error
+seatAllotment = "window"; // no error
